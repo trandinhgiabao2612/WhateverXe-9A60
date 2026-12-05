@@ -151,6 +151,5 @@
   "-wex-dsi-hdmi-test": [],
   "-wex-dsi-power-test": [],
   "-wex-no-edp": [],
-  "-wex-dsi-power-test": [],
   "-wex-skip-gputicks": []
 }
